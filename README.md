@@ -9,8 +9,8 @@ An independent reading guide to [Anthropic’s crypto-notes](https://github.com/
 | If you’re interested in | Start with | Then select this reading path |
 | --- | --- | --- |
 | How a proof can cover executable code | [ML-DSA machine-code proofs, note 7](https://alexcarterhq.github.io/crypto-notes-ranked/#note-7) | From specifications to binaries |
-| How much work it takes to move data | [Circuit size and reordering, note 139](https://alexcarterhq.github.io/crypto-notes-ranked/#note-139) | What unconditional means |
-| Why string solvers can run into undecidable questions | [String equations with length constraints, note 192](https://alexcarterhq.github.io/crypto-notes-ranked/#note-192) | Surprises beyond cryptography |
+| How much work it takes to move data | [Circuit size and reordering, note 139](https://alexcarterhq.github.io/crypto-notes-ranked/#note-139) | What unconditional security means |
+| Why string solvers can run into undecidable questions | [String equations with length constraints, note 192](https://alexcarterhq.github.io/crypto-notes-ranked/#note-192) | Mathematics and computer science |
 
 Search by keyword or type a note ID such as `#139`. The number on the left is the guide’s rank. The number on the right is Anthropic’s original note ID. Select a title, then copy the URL from the address bar. That link stays the same if the ranking changes.
 
